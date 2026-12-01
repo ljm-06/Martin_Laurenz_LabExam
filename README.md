@@ -4,8 +4,8 @@
 
 | | |
 |---|---|
-| **Figma design** | PASTE_FIGMA_LINK_HERE |
-| **Screen recording** | [recording/keyspace-demo.mp4](recording/keyspace-demo.mp4) |
+| **Figma design** | https://www.figma.com/make/LoYFC64JzoY2Hsg2IF17jA/KeySpace-Auth-Screens?t=aYapdN7FTSxo9PZo-20&fullscreen=1 |
+| **Screen recording** | [recording/keyspace-demo.mp4](recording/recording.mp4) |
 
 KeySpace is a simple account portal with a **Login** page and a **Registration** page, designed in Figma and built with PHP and MySQL. The look follows the Figma file: a navy brand panel with the KeySpace keyhole logo on the left, and a clean light form panel with teal accents on the right. On small screens the brand panel becomes a top header band.
 
