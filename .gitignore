@@ -1,0 +1,8 @@
+# Local database settings
+config/database.php
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
